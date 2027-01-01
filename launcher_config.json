@@ -17,11 +17,11 @@
   "servers": [
     {
       "name": "CAPITAL RP | 01",
-      "ip": "54.38.117.78",
-      "port": 1225,
+      "ip": "188.127.241.74",
+      "port": 3456,
       "x2": true,
-      "online": 49,
-      "maxonline": 50
+      "online": 2,
+      "maxonline": 1000
     }
   ],
 
@@ -36,8 +36,8 @@
 
 "cache": {
   "enabled": true,
-  "api_url": "https://gitlab.com/api/v4/projects/87616550/packages/generic/capital-cache/brilliant-phone-2026-10-29/api-allowed-2026-10-30.json",
-  "files_url": "https://gitlab.com/api/v4/projects/87616550/packages/generic/capital-cache/brilliant-phone-2026-10-29/"
+  "api_url": "https://huggingface.co/datasets/alex4857385/crmp-cache/raw/main/cache_files.json",
+  "files_url": "https://huggingface.co/datasets/alex4857385/StageBRP_cache/tree/main"
 },
   
   "version": {
