@@ -37,7 +37,7 @@
 "cache": {
   "enabled": true,
   "api_url": "https://huggingface.co/datasets/alex4857385/crmp-cache/raw/main/cache_files.json",
-  "files_url": "https://huggingface.co/datasets/alex4857385/StageBRP_cache/tree/main"
+  "files_url": "https://huggingface.co/datasets/alex4857385/crmp-cache/resolve/main/StageBRP_cache.zip"
 },
   
   "version": {
